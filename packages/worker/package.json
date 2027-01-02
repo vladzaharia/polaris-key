@@ -26,7 +26,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@noble/curves": "2.4.0",
+    "@noble/curves": "2.5.1",
     "@polaris-key/brand": "workspace:*",
     "@polaris-key/catalog": "workspace:*",
     "@polaris-key/client-core": "workspace:*",
@@ -34,18 +34,18 @@
     "@polaris-key/manifest": "workspace:*",
     "@polaris-key/protocol": "workspace:*",
     "@polaris-key/zstd-wasm": "workspace:*",
-    "@simplewebauthn/server": "13.3.3",
-    "jose": "^6.2.12",
+    "@simplewebauthn/server": "14.2.1",
+    "jose": "^6.3.1",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "0.19.1",
-    "@cloudflare/workers-types": "^4.20251001.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@polaris-key/cli": "workspace:*",
     "@polaris-key/node": "workspace:*",
     "@types/better-sqlite3": "^7.6.11",
-    "better-sqlite3": "^11.8.0",
-    "playwright": "1.63.0",
+    "better-sqlite3": "^13.2.0",
+    "playwright": "1.66.1",
     "wrangler": "4.116.0"
   }
 }
